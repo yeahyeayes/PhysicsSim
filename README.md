@@ -8,7 +8,6 @@ id recommend you using this with PLUGINS! , a feature that lets you install comm
 :P
 
 # Programming languages
-- ~~Python~~ (used for older engine)
 - C++
 - C#
 
