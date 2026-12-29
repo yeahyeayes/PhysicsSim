@@ -1,4 +1,4 @@
-# Rules
+# Contributing Rules
 i thought of making rules due to some people on github not knowing how this thing works
 or how that thing works , also due to the rise of claude ive decided to make rules
 
