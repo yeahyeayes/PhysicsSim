@@ -19,4 +19,6 @@ The image shown is where YOU should go and discuss about bugs
 If you want to restructure the repo.. just make a FORK its not hard and ive done that before
 you cant go and CHANGE the entire branch , i guess sure you can commit a file but that doesnt mean you should break the folder structure!
 
-# THOSE are all 3 rules that you should follow , if you cant follow it i dont know what to tell you
+# Contributors! 
+- Me! (yeahyeayes)
+- no one else :(
