@@ -1,6 +1,9 @@
 # Physics-Simulationer
+<sub>"Everybody's favorite Physics app!"</sub>
+---
+<img width="156" height="157" alt="Screenshot_2026-08-11_024227" src="https://github.com/user-attachments/assets/91dc5b2a-eb51-43fa-8b35-2435fcc553bd" />
 
--------------------------------------------------------------------------------
+<sub>(the logo ^^^)</sub>
 
 Physics simulationer (or PhysicsSim for short) is a physics playground made because i wanted to improve my coding skills! (and fool around)
 it started out rough because i was using python for everything but now that im becoming better ive moved onto C# and C++ :)
